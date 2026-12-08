@@ -1,0 +1,312 @@
+{
+  "held-out techniques (test)": {
+    "fine-tuned": {
+      "perplexity": 15.810794354066463,
+      "metrics": {
+        "name": {
+          "exact_match": 0.015873015873015872,
+          "n": 63
+        },
+        "tactic": {
+          "set_f1": 0.30158730158730157,
+          "exact_match": 0.30158730158730157,
+          "n": 63
+        },
+        "classify": {
+          "set_f1": 0.8095238095238095,
+          "exact_match": 0.8095238095238095,
+          "n": 63
+        },
+        "mitigations": {
+          "id_f1": 0.26120109205215586,
+          "id_recall": 0.33137453562985475,
+          "n": 47
+        },
+        "detection": {
+          "id_f1": 0.0,
+          "id_recall": 0.0,
+          "n": 63
+        },
+        "_fabricated_id_rate": 0.0,
+        "_ids_emitted": 255
+      },
+      "examples": [
+        {
+          "prompt": "Explain MITRE ATT&CK technique T1003 (OS Credential Dumping):\n",
+          "gold": "Adversaries may attempt to dump credentials to obtain account login and credential material, normally in the form of a hash or a clear text password. Credentials can be obtained from OS caches, memory, or structures. Credentials can then be used to perform Lateral Movement and access restricted info",
+          "generated": "Adversaries may dump credentials in order to evade detection. OS Credentials dump are a method of storing credentials in a file system. OS Credentials are stored in a file system directory called the `/Library/System/Library/System/Library/System/Library/System/Library/System/Library/System/Library/"
+        },
+        {
+          "prompt": "Which tactics does MITRE ATT&CK technique T1003 (OS Credential Dumping) belong to?\n",
+          "gold": "Credential Access",
+          "generated": "Persistence"
+        },
+        {
+          "prompt": "Which mitigations apply to T1003 (OS Credential Dumping)?\n",
+          "gold": "M1015: Active Directory Configuration\nM1017: User Training\nM1025: Privileged Process Integrity\nM1026: Privileged Account Management\nM1027: Password Policies\nM1028: Operating System Configuration\nM1040: Behavior Prevention on Endpoint\nM1041: Encrypt Sensitive Information\nM1043: Credential Access Prot",
+          "generated": "M1026: Privileged Account Management\nM1028: Operating System Configuration\nM1030: Network Segmentation\nM1032: Multi-factor Authentication\nM1037: Filter Network Traffic\nM1042: Disable or Remove Feature or Program\nM1047: Audit"
+        },
+        {
+          "prompt": "Explain MITRE ATT&CK technique T1003.001 (LSASS Memory):\n",
+          "gold": "Adversaries may attempt to access credential material stored in the process memory of the Local Security Authority Subsystem Service (LSASS). After a user logs on, the system generates and stores a variety of credential materials in LSASS process memory. These credential materials can be harvested b",
+          "generated": "Adversaries may abuse LSASS memory to store commands and data. LSASS is a protocol for storing data in memory. The LSASS memory is stored in a separate file called the LSASS_SYSTEM_DATA.dll file.\n\nLSASS is a protocol for storing data in memory. The LSASS_SYSTEM_DATA.dll file contains a list of comma"
+        },
+        {
+          "prompt": "Which tactics does MITRE ATT&CK technique T1003.001 (LSASS Memory) belong to?\n",
+          "gold": "Credential Access",
+          "generated": "Persistence"
+        },
+        {
+          "prompt": "Which mitigations apply to T1003.001 (LSASS Memory)?\n",
+          "gold": "M1017: User Training\nM1025: Privileged Process Integrity\nM1026: Privileged Account Management\nM1027: Password Policies\nM1028: Operating System Configuration\nM1040: Behavior Prevention on Endpoint\nM1043: Credential Access Protection",
+          "generated": "M1026: Privileged Account Management\nM1028: Operating System Configuration\nM1030: Network Segmentation\nM1032: Multi-factor Authentication\nM1037: Filter Network Traffic\nM1042: Disable or Remove Feature or Program\nM1047: Audit"
+        }
+      ]
+    },
+    "base (untuned)": {
+      "perplexity": 50.812723750352504,
+      "metrics": {
+        "name": {
+          "exact_match": 0.0,
+          "n": 63
+        },
+        "tactic": {
+          "set_f1": 0.0,
+          "exact_match": 0.0,
+          "n": 63
+        },
+        "classify": {
+          "set_f1": 0.0,
+          "exact_match": 0.0,
+          "n": 63
+        },
+        "mitigations": {
+          "id_f1": 0.0,
+          "id_recall": 0.0,
+          "n": 47
+        },
+        "detection": {
+          "id_f1": 0.0,
+          "id_recall": 0.0,
+          "n": 63
+        },
+        "_fabricated_id_rate": null,
+        "_ids_emitted": 0
+      },
+      "examples": [
+        {
+          "prompt": "Explain MITRE ATT&CK technique T1003 (OS Credential Dumping):\n",
+          "gold": "Adversaries may attempt to dump credentials to obtain account login and credential material, normally in the form of a hash or a clear text password. Credentials can be obtained from OS caches, memory, or structures. Credentials can then be used to perform Lateral Movement and access restricted info",
+          "generated": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+        },
+        {
+          "prompt": "Which tactics does MITRE ATT&CK technique T1003 (OS Credential Dumping) belong to?\n",
+          "gold": "Credential Access",
+          "generated": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+        },
+        {
+          "prompt": "Which mitigations apply to T1003 (OS Credential Dumping)?\n",
+          "gold": "M1015: Active Directory Configuration\nM1017: User Training\nM1025: Privileged Process Integrity\nM1026: Privileged Account Management\nM1027: Password Policies\nM1028: Operating System Configuration\nM1040: Behavior Prevention on Endpoint\nM1041: Encrypt Sensitive Information\nM1043: Credential Access Prot",
+          "generated": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+        },
+        {
+          "prompt": "Explain MITRE ATT&CK technique T1003.001 (LSASS Memory):\n",
+          "gold": "Adversaries may attempt to access credential material stored in the process memory of the Local Security Authority Subsystem Service (LSASS). After a user logs on, the system generates and stores a variety of credential materials in LSASS process memory. These credential materials can be harvested b",
+          "generated": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+        },
+        {
+          "prompt": "Which tactics does MITRE ATT&CK technique T1003.001 (LSASS Memory) belong to?\n",
+          "gold": "Credential Access",
+          "generated": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+        },
+        {
+          "prompt": "Which mitigations apply to T1003.001 (LSASS Memory)?\n",
+          "gold": "M1017: User Training\nM1025: Privileged Process Integrity\nM1026: Privileged Account Management\nM1027: Password Policies\nM1028: Operating System Configuration\nM1040: Behavior Prevention on Endpoint\nM1043: Credential Access Protection",
+          "generated": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+        }
+      ]
+    }
+  },
+  "seen techniques (train sample)": {
+    "fine-tuned": {
+      "perplexity": 7.562062824327584,
+      "metrics": {
+        "name": {
+          "exact_match": 0.0,
+          "n": 40
+        },
+        "tactic": {
+          "set_f1": 0.5333333333333333,
+          "exact_match": 0.5,
+          "n": 40
+        },
+        "mitigations": {
+          "id_f1": 0.25328449328449326,
+          "id_recall": 0.2978571428571429,
+          "n": 40
+        },
+        "detection": {
+          "id_f1": 0.0,
+          "id_recall": 0.0,
+          "n": 40
+        },
+        "classify": {
+          "set_f1": 0.9083333333333334,
+          "exact_match": 0.825,
+          "n": 40
+        },
+        "_fabricated_id_rate": 0.0,
+        "_ids_emitted": 180
+      },
+      "examples": [
+        {
+          "prompt": "Explain MITRE ATT&CK technique T1685.003 (Modify or Spoof Tool UI):\n",
+          "gold": "Adversaries may spoof or manipulate security tool user interfaces (UIs) to falsely indicate tools are functioning normally and delay detection and response. \n\nAdversaries may present misleading or falsified security tool interfaces (UIs) that display normal or healthy status indicators, even when un",
+          "generated": "Adversaries may spoof or spoof the UI of a system or application to evade detection. Modifications to the UI of a system or application may be used to spoof the operating system or application's operating system components.\n\nModifications to the operating system or application may be used to spoof t"
+        },
+        {
+          "prompt": "Explain MITRE ATT&CK technique T1137 (Office Application Startup):\n",
+          "gold": "Adversaries may leverage Microsoft Office-based applications for persistence between startups. Microsoft Office is a fairly common application suite on Windows-based operating systems within an enterprise network. There are multiple mechanisms that can be used with Office for persistence when an Off",
+          "generated": "Adversaries may create a startup application that can be used during targeting. Startup applications can be created using a variety of different methods, including creating a new application, or creating a new one.\n\nAdversaries may create a startup application that can be used during targeting. Star"
+        },
+        {
+          "prompt": "Explain MITRE ATT&CK technique T1134.004 (Parent PID Spoofing):\n",
+          "gold": "Adversaries may spoof the parent process identifier (PPID) of a new process to evade process-monitoring defenses or to elevate privileges. New processes are typically spawned directly from their parent, or calling, process unless explicitly specified. One way of explicitly assigning the PPID of a ne",
+          "generated": "Adversaries may hijack a parent PID to evade detection. Parent PID Spoofing is a method of hijacking a system or system-wide system hijacking. Parent PID Spoofing is a method of hijacking a system or system-wide system hijacking.\n\nAdversaries may hijack a system or system-wide system-wide system-wid"
+        },
+        {
+          "prompt": "Explain MITRE ATT&CK technique T1555.004 (Windows Credential Manager):\n",
+          "gold": "Adversaries may acquire credentials from the Windows Credential Manager. The Credential Manager stores credentials for signing into websites, applications, and/or devices that request authentication through NTLM or Kerberos in Credential Lockers (previously known as Windows Vaults).\n\nThe Windows Cre",
+          "generated": "Adversaries may abuse Windows Credential Manager (WMI) to execute malicious code. WMI is a Windows utility that allows users to create and execute arbitrary code in a specified location. WMI is a Windows utility that allows users to create and execute arbitrary code in a specified location.\n\nWMI is "
+        },
+        {
+          "prompt": "Explain MITRE ATT&CK technique T1570 (Lateral Tool Transfer):\n",
+          "gold": "Adversaries may transfer tools or other files between systems in a compromised environment. Once brought into the victim environment (i.e., Ingress Tool Transfer) files may then be copied from one system to another to stage adversary tools or other files over the course of an operation.\n\nAdversaries",
+          "generated": "Adversaries may transfer files or files to a remote system to evade detection. Lateral tools are commonly used by adversaries to transfer files or files to remote systems. Lateral tools are commonly used by adversaries to transfer files or files to remote systems.\n\nLateral tools can be used to trans"
+        },
+        {
+          "prompt": "Explain MITRE ATT&CK technique T1543.005 (Container Service):\n",
+          "gold": "Adversaries may create or modify container or container cluster management tools that run as daemons, agents, or services on individual hosts. These include software for creating and managing individual containers, such as Docker and Podman, as well as container cluster node-level agents such as kub",
+          "generated": "Adversaries may abuse container services to proxy execution of malicious payloads. Container services are containers that are used by a wide variety of applications, including web applications, cloud storage, and cloud storage.\n\nContainer services are commonly used for managing applications, includi"
+        }
+      ]
+    },
+    "base (untuned)": {
+      "perplexity": 50.54986841275664,
+      "metrics": {
+        "name": {
+          "exact_match": 0.0,
+          "n": 40
+        },
+        "tactic": {
+          "set_f1": 0.0,
+          "exact_match": 0.0,
+          "n": 40
+        },
+        "mitigations": {
+          "id_f1": 0.0,
+          "id_recall": 0.0,
+          "n": 40
+        },
+        "detection": {
+          "id_f1": 0.0,
+          "id_recall": 0.0,
+          "n": 40
+        },
+        "classify": {
+          "set_f1": 0.0,
+          "exact_match": 0.0,
+          "n": 40
+        },
+        "_fabricated_id_rate": null,
+        "_ids_emitted": 0
+      },
+      "examples": [
+        {
+          "prompt": "Explain MITRE ATT&CK technique T1685.003 (Modify or Spoof Tool UI):\n",
+          "gold": "Adversaries may spoof or manipulate security tool user interfaces (UIs) to falsely indicate tools are functioning normally and delay detection and response. \n\nAdversaries may present misleading or falsified security tool interfaces (UIs) that display normal or healthy status indicators, even when un",
+          "generated": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+        },
+        {
+          "prompt": "Explain MITRE ATT&CK technique T1137 (Office Application Startup):\n",
+          "gold": "Adversaries may leverage Microsoft Office-based applications for persistence between startups. Microsoft Office is a fairly common application suite on Windows-based operating systems within an enterprise network. There are multiple mechanisms that can be used with Office for persistence when an Off",
+          "generated": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+        },
+        {
+          "prompt": "Explain MITRE ATT&CK technique T1134.004 (Parent PID Spoofing):\n",
+          "gold": "Adversaries may spoof the parent process identifier (PPID) of a new process to evade process-monitoring defenses or to elevate privileges. New processes are typically spawned directly from their parent, or calling, process unless explicitly specified. One way of explicitly assigning the PPID of a ne",
+          "generated": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+        },
+        {
+          "prompt": "Explain MITRE ATT&CK technique T1555.004 (Windows Credential Manager):\n",
+          "gold": "Adversaries may acquire credentials from the Windows Credential Manager. The Credential Manager stores credentials for signing into websites, applications, and/or devices that request authentication through NTLM or Kerberos in Credential Lockers (previously known as Windows Vaults).\n\nThe Windows Cre",
+          "generated": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+        },
+        {
+          "prompt": "Explain MITRE ATT&CK technique T1570 (Lateral Tool Transfer):\n",
+          "gold": "Adversaries may transfer tools or other files between systems in a compromised environment. Once brought into the victim environment (i.e., Ingress Tool Transfer) files may then be copied from one system to another to stage adversary tools or other files over the course of an operation.\n\nAdversaries",
+          "generated": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+        },
+        {
+          "prompt": "Explain MITRE ATT&CK technique T1543.005 (Container Service):\n",
+          "gold": "Adversaries may create or modify container or container cluster management tools that run as daemons, agents, or services on individual hosts. These include software for creating and managing individual containers, such as Docker and Podman, as well as container cluster node-level agents such as kub",
+          "generated": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+        }
+      ]
+    }
+  },
+  "_reference_baselines": {
+    "held-out techniques (test)": {
+      "always 'Stealth' (most common in train)": {
+        "tactic": {
+          "set_f1": 0.047619047619047616,
+          "exact_match": 0.047619047619047616,
+          "n": 63
+        },
+        "classify": {
+          "set_f1": 0.047619047619047616,
+          "exact_match": 0.047619047619047616,
+          "n": 63
+        }
+      },
+      "always every tactic": {
+        "tactic": {
+          "set_f1": 0.15826330532212884,
+          "exact_match": 0.0,
+          "n": 63
+        },
+        "classify": {
+          "set_f1": 0.15826330532212884,
+          "exact_match": 0.0,
+          "n": 63
+        }
+      }
+    },
+    "seen techniques (train sample)": {
+      "always 'Stealth' (most common in train)": {
+        "tactic": {
+          "set_f1": 0.21666666666666665,
+          "exact_match": 0.2,
+          "n": 40
+        },
+        "classify": {
+          "set_f1": 0.21666666666666665,
+          "exact_match": 0.1,
+          "n": 40
+        }
+      },
+      "always every tactic": {
+        "tactic": {
+          "set_f1": 0.1360294117647059,
+          "exact_match": 0.0,
+          "n": 40
+        },
+        "classify": {
+          "set_f1": 0.15747549019607843,
+          "exact_match": 0.0,
+          "n": 40
+        }
+      }
+    }
+  }
+}
