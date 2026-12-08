@@ -1,0 +1,11 @@
+[project]
+name = "attack-llm"
+version = "0.2.0"
+description = "Fine-tuning a small language model on MITRE ATT&CK, with a held-out evaluation"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning"]
