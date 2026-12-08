@@ -55,9 +55,34 @@ mitre/cti  ──►  data.py  ──►  train.py  ──►  evaluate.py  ─�
 
 ## Results
 
-<!-- RESULTS: paste the headline table from results/RESULTS.md after running the Colab notebook. -->
-Numbers come from `python -m attack_llm.evaluate` and are written to [`results/RESULTS.md`](results/).
-Run the pipeline below (≈ a Colab GPU session) to regenerate them.
+Setup: ATT&CK v20.1, DistilGPT2, seed 42, one run on a Colab T4 (~21 min). Training stopped early;
+the best epoch (5) was kept. The test split is 63 techniques from families never seen in training or
+validation. Full tables, including seen-technique results and constant-answer baselines:
+[`results/RESULTS.md`](results/RESULTS.md).
+
+| Test metric (n = 63 unless noted) | Fine-tuned | Untuned base | Constant-answer baseline |
+|---|---|---|---|
+| Perplexity, held-out techniques | 15.81 | 50.81 | n/a |
+| Perplexity, seen techniques | 7.56 | 50.55 | n/a |
+| `classify`: description → tactics (exact match) | **0.81** | 0.00 | 0.05 (most common tactic), 0.16 F1 (all tactics) |
+| `tactic`: ID + name → tactics (exact match) | 0.30 | 0.00 | 0.05, 0.16 F1 |
+| `mitigations`: ID recall / F1 (n = 47) | 0.33 / 0.26 | 0.00 | not measured |
+| `name`: technique name from ID (exact match) | 0.016 | 0.00 | n/a |
+| `detection`: ID recall | 0.00 | 0.00 | 0 by construction |
+
+**What this shows**
+- Fine-tuning generalises on a task whose answer can be inferred from the prompt: it classified 81% of
+  unseen techniques into the right tactic from the description alone.
+- It does not work as a lookup table. Names recalled from IDs were 1.6% (held-out) and 0% (seen), and
+  detection IDs 0%. Retrieval over the STIX data is the right tool for ATT&CK reference.
+- The 0% fabricated-ID rate only means every emitted ID exists in ATT&CK. Mitigation and detection IDs
+  are densely numbered, so existence is a weak test; most emitted IDs were attached to the wrong
+  technique (mitigation F1 0.26, detection recall 0).
+
+**Caveats:** 63 test techniques give roughly ±10 percentage points; single seed; the untuned base
+model scores 0 partly because it does not produce the answer format at all; mitigation scores on seen
+and held-out techniques are about equal (0.25 vs 0.26 F1), which suggests a frequency prior rather than
+technique-specific recall (no mitigation baseline yet).
 
 ## Reproduce
 
