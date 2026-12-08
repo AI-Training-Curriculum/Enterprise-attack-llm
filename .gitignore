@@ -6,3 +6,4 @@ __pycache__/
 # generated artefacts: rebuild with the commands in the README
 data/
 outputs/
+run_outputs/
